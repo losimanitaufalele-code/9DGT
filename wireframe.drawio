@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="28.0.9">
+  <diagram name="Page-1" id="0f7Q_tspieykfXc2JEJ5">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Lzcv3llz05UTYWTk5Q-Z-1" value="" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.browserWindow;rSize=0;strokeColor=#666666;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=,;recursiveResize=0;labelBackgroundColor=#FFCCCC;labelBorderColor=none;fontFamily=Garamond;" vertex="1" parent="1">
+          <mxGeometry x="140" y="160" width="550" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Lzcv3llz05UTYWTk5Q-Z-2" value="Page 1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.anchor;fontSize=17;fontColor=#666666;align=left;whiteSpace=wrap;" vertex="1" parent="Lzcv3llz05UTYWTk5Q-Z-1">
+          <mxGeometry x="60" y="12" width="110" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Lzcv3llz05UTYWTk5Q-Z-3" value="https://www.draw.io" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.anchor;rSize=0;fontSize=17;fontColor=#666666;align=left;" vertex="1" parent="Lzcv3llz05UTYWTk5Q-Z-1">
+          <mxGeometry x="130" y="60" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Lzcv3llz05UTYWTk5Q-Z-4" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Lzcv3llz05UTYWTk5Q-Z-1">
+          <mxGeometry x="10" y="120" width="530" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Lzcv3llz05UTYWTk5Q-Z-5" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Heading&lt;/h1&gt;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;labelBackgroundColor=#FFCCCC;" vertex="1" parent="Lzcv3llz05UTYWTk5Q-Z-1">
+          <mxGeometry x="10" y="120" width="520" height="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
